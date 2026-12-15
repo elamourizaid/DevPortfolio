@@ -1,10 +1,10 @@
 body {
     font-family: Arial, sans-serif;
     margin: 0;
-    background-color: #f4f4f4;
+    background-color: green;
 }
 header {
-    background-color: red;
+    background-color: #2563eb;
     color: white;
     padding: 20px;
     text-align: center;
